@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Viewport -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!--Favicon-->
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Font Style -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Smythe&display=
+  swap" rel="stylesheet">
+
+  <!-- CSS Styling -->
+  <link href="Index.css" rel="stylesheet" type="text/css">
+  <title>Ordering</title>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Jimmy's Diner</h1>
+      <p>The best burgers and pizza in town</p>
+    </header>
+
+    <div id="order">
+
+    </div>
+
+    <div class="shop">
+
+      <h2>Your Order</h2>
+
+      <div class="shopping-list">
+
+        <ul id="carist">
+          
+        </ul>
+
+      </div>
+      
+      <ul class="price">
+        <li>Total Price: <span id="price"></span></li>
+      </ul>
+
+      <button id="completBtn" class="complete">Complete order</button>
+
+    </div>
+    
+    <div class="form">
+      <form>
+
+        <h3>Enter card details</h3>
+        <input 
+          type="text"
+          name="Name" 
+          placeholder="Enter your name" 
+          required>
+        <input 
+          type="text" 
+          name="Card number" 
+          placeholder="Enter your card number" 
+          required
+          maxlength="16" 
+          minlength="15">
+        <input 
+          type="text" 
+          name="CVV" 
+          placeholder="Enter CVV" 
+          maxlength="3" 
+          pattern="[0-9]{3}"
+          required>
+
+        <button id="formbtn" type="submit">Pay</button>
+      </form>
+    </div>
+
+  </main>
+
+  <script type="module" src="Index.js"></script>
+</body>
+</html>

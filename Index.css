@@ -1,0 +1,251 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  font-family: "Smythe", system-ui;
+  min-width: 400px;
+  position: relative;
+}
+
+main {
+  width: 450px;
+  padding: 0 0 10px 0;
+  border: 1px solid black;
+  position: relative;
+  display: block;
+}
+
+header {
+  margin: 0;
+  padding: 0 50px;
+  background-image: url('Burger.png');
+  background-position: center;
+  background-repeat: none;
+  background-size: cover;
+  height: 150px;
+  max-width: 100%;
+  line-height: 20px;
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 39px;
+  font-weight: 300;
+}
+
+header p {
+  font-weight: 300;
+}
+
+.block {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.316);
+  margin: 50px 40px 0px 40px;
+  padding: 0 0 5px 0;
+}
+
+.first {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  line-height: 7px;
+}
+
+.food-img {
+  height: 70px;
+  margin: 0px 20px 0px 0px;
+}
+
+.first div p {
+  margin: 0px 0px 25px 0px;
+}
+
+.first div p span {
+  color: #8B8B8B;
+}
+
+.second {
+  width: 40px;
+  height: 40px;
+  margin: 0px;
+  background: none;
+  border: 1px solid #8B8B8B;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.25s;
+  cursor: pointer;
+}
+
+.second:hover, .second:focus {
+  background-color: black;
+  color: white;
+}
+
+.second:active {
+  scale: 0.6;
+}
+
+.second {
+  padding: 0px;
+  font-size: x-large;
+  font-weight: lighter;
+}
+
+.shop {
+  width: 85%;
+  margin: 25px auto 0px auto;
+}
+
+.shop h2 {
+  text-align: center;
+  font-size: x-large;
+  margin: 0;
+}
+
+.shopping-list {
+  margin: 70px 0px 5px 0px;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.791);
+}
+
+ul {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  font-size: xx-large;
+  font-weight: lighter;
+  margin: 20px 0px;
+}
+
+.remove {
+  background: none;
+  color: rgba(0, 0, 0, 0.505);
+  border: none;
+  font-size: small;
+  cursor: pointer;
+}
+
+.price {
+  margin: 0 0 50px 0;
+}
+
+.complete {
+  width: 100%;
+  background: #16DB99;
+  border: none;
+  height: 50px;
+  color: white;
+  font-weight: 400;
+  font-size: large;
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+.complete:active {
+  scale: 0.6;
+}
+
+.complete:focus {
+  background: none;
+  color: #16DB99;
+}
+
+.form {
+  display: none;
+  position: fixed;
+  bottom: 50%;
+  left: 10%;
+  right: 10%;
+  top: 30%;
+}
+
+form {
+  width: 350px;
+  height: 330px;
+  padding: 10px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 1);
+  border-radius: 5px;
+}
+
+input {
+  height: 2.5rem;
+  margin-bottom: 20px;
+  width: 90%;
+  border-radius: 5px;
+  border: 0.5px solid black;
+}
+
+input::placeholder {
+  padding: 0px;
+}
+
+input[type = "text"] {
+  padding-left: 10px;
+}
+
+input[type = "number"] {
+  padding-left: 10px;
+}
+
+form h3 {
+  text-align: center;
+}
+
+form button {
+  width: 90%;
+  background-color: #16DB99;
+  border: none;
+  color: whitesmoke;
+  padding: 1em;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+form button:active {
+  scale: 0.6;
+}
+
+form button:focus {
+  color: #FFFFFF;
+  background-color: #16DB99;
+}
+form button:disabled {
+  background-color: grey;
+  cursor: not-allowed;
+}
+
+.end {
+  display: none;
+  background: #ECFDF5;
+  color: #065F46;
+  font-size: x-large;
+  text-align: center;
+  padding: 50px;
+  margin: 50px auto;
+}
